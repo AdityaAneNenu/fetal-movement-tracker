@@ -14,3 +14,7 @@ web-build/
 .env.local
 build/
 .gradle/
+
+# Markdown files except README
+*.md
+!README.md

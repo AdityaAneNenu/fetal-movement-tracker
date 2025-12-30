@@ -5,19 +5,39 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "platforms": ["ios", "android"],
+    "icon": "./assets/logo1.png.png",
+    "platforms": [
+      "ios",
+      "android"
+    ],
     "assetBundlePatterns": [
       "**/*"
     ],
     "ios": {
-      "supportsTabletMode": true,
       "bundleIdentifier": "com.example.fetaltracker"
     },
     "android": {
-      "package": "com.example.fetaltracker"
+      "package": "com.example.fetaltracker",
+      "permissions": ["ACCESS_FINE_LOCATION", "VIBRATE"],
+      "splash": {
+        "backgroundColor": "#6366F1"
+      }
     },
+    "plugins": [
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Allow $(PRODUCT_NAME) to access your device motion to detect fetal movements."
+        }
+      ]
+    ],
     "updates": {
       "enabled": false
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f1b9175b-f182-4186-84fb-5157b5e068d6"
+      }
     }
   }
 }

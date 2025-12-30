@@ -19,6 +19,7 @@ export const generateTestData = async () => {
       time: '09:30',
       durationMinutes: 12,
       durationSeconds: 45,
+      kickCount: 10,
       timestamp: Date.now() - 86400000 * 3, // 3 days ago
     },
     {
@@ -27,6 +28,7 @@ export const generateTestData = async () => {
       time: '14:15',
       durationMinutes: 10,
       durationSeconds: 32,
+      kickCount: 10,
       timestamp: Date.now() - 86400000 * 4, // 4 days ago
     },
     {
@@ -35,6 +37,7 @@ export const generateTestData = async () => {
       time: '08:45',
       durationMinutes: 11,
       durationSeconds: 23,
+      kickCount: 10,
       timestamp: Date.now() - 86400000 * 5, // 5 days ago
     },
     {
@@ -43,6 +46,7 @@ export const generateTestData = async () => {
       time: '16:00',
       durationMinutes: 9,
       durationSeconds: 15,
+      kickCount: 10,
       timestamp: Date.now() - 86400000 * 6, // 6 days ago
     },
   ];

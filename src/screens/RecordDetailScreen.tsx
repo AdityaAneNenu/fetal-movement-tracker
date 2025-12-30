@@ -74,7 +74,7 @@ const RecordDetailScreen: React.FC<RecordDetailScreenProps> = ({ navigation, rou
           
           <View style={styles.detailItem}>
             <View style={[styles.iconCircle, { backgroundColor: theme.surface }]}>
-              <Text style={styles.iconText}>⏱️</Text>
+              <View style={[styles.iconDot, { backgroundColor: theme.primary }]} />
             </View>
             <View style={styles.detailTextContainer}>
               <Text style={[styles.detailTitle, { color: theme.text }]}>Recording Duration</Text>
@@ -86,7 +86,7 @@ const RecordDetailScreen: React.FC<RecordDetailScreenProps> = ({ navigation, rou
 
           <View style={styles.detailItem}>
             <View style={[styles.iconCircle, { backgroundColor: theme.surface }]}>
-              <Text style={styles.iconText}>👶</Text>
+              <View style={[styles.iconDot, { backgroundColor: theme.primary }]} />
             </View>
             <View style={styles.detailTextContainer}>
               <Text style={[styles.detailTitle, { color: theme.text }]}>Kick Count</Text>
@@ -98,7 +98,7 @@ const RecordDetailScreen: React.FC<RecordDetailScreenProps> = ({ navigation, rou
 
           <View style={styles.detailItem}>
             <View style={[styles.iconCircle, { backgroundColor: theme.surface }]}>
-              <Text style={styles.iconText}>📅</Text>
+              <View style={[styles.iconDot, { backgroundColor: theme.primary }]} />
             </View>
             <View style={styles.detailTextContainer}>
               <Text style={[styles.detailTitle, { color: theme.text }]}>Session Date</Text>
@@ -210,8 +210,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginRight: 12,
   },
-  iconText: {
-    fontSize: 24,
+  iconDot: {
+    width: 12,
+    height: 12,
+    borderRadius: 6,
   },
   detailTextContainer: {
     flex: 1,

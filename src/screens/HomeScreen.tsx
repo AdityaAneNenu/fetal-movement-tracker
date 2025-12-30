@@ -81,10 +81,9 @@ const HomeScreen: React.FC<HomeScreenProps> = ({ navigation }) => {
       {/* Header Section */}
       <View style={[styles.header, { borderBottomColor: theme.borderLight }]}>
         <View style={styles.headerLeft}>
-          <Text style={[styles.headerTitle, { color: theme.text }]}>DFM (Kick counter)</Text>
+          <Text style={[styles.headerTitle, { color: theme.text }]}>DFM (Kick Counter)</Text>
           <View style={[styles.kickBadge, { backgroundColor: theme.accent }]}>
-            <Text style={styles.kickBadgeIcon}>🔥</Text>
-            <Text style={[styles.kickBadgeText, { color: '#fff' }]}>0</Text>
+            <Text style={[styles.kickBadgeText, { color: '#fff' }]}>Kick Counter</Text>
           </View>
         </View>
         <View style={styles.headerRight}>
@@ -186,16 +185,12 @@ const styles = StyleSheet.create({
   kickBadge: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: 8,
-    paddingVertical: 4,
+    paddingHorizontal: 10,
+    paddingVertical: 5,
     borderRadius: 12,
-    gap: 4,
-  },
-  kickBadgeIcon: {
-    fontSize: 12,
   },
   kickBadgeText: {
-    fontSize: 13,
+    fontSize: 12,
     fontWeight: '600',
   },
   themeToggle: {
