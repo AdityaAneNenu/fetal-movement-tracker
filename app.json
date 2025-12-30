@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Fetal Movement Tracker",
+    "slug": "fetal-movement-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.example.fetaltracker"
+    },
+    "android": {
+      "package": "com.example.fetaltracker"
+    },
+    "updates": {
+      "enabled": false
+    }
+  }
+}

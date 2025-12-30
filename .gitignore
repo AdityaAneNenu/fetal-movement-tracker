@@ -1,0 +1,16 @@
+.expo/
+.expo-shared/
+dist/
+node_modules/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+.env
+.env.local
+build/
+.gradle/
